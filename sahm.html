@@ -313,10 +313,10 @@ pre.msg{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 
 <section class="band mine" id="mine"><div class="wrap">
  <h2>سهم من در یلدای ۱۴۰۵</h2>
- <p class="lead" style="color:var(--ink)">سهم‌ها مثل یک «لیست زنجیره‌ای» در گروه خانوادگی دست‌به‌دست می‌شود، ولی این صفحه حسابش را برایتان نگه می‌دارد: آخرین پیام «وضعیت سهم‌ها» را از گروه کپی و اینجا بچسبانید، سهم خانواده‌تان را بردارید، و پیام تازه را در گروه بفرستید. هر کس سهمی بردارد از «مانده» کم می‌شود و نفر بعدی فقط باقی‌مانده را می‌بیند. بی‌نیاز از اینترنت خاص، حساب کاربری یا جدول.</p>
+ <p class="lead" style="color:var(--ink)">سهم‌ها مثل یک «لیست زنجیره‌ای» در گروه خانوادگی دست‌به‌دست می‌شود: روی <b>لینکِ آخرین پیام «🍉 وضعیت سهم‌ها»</b> در گروه بزنید تا همین صفحه با آخرین وضعیت باز شود؛ نامتان را انتخاب کنید، سهم خانواده‌تان را بردارید و با «ارسال در واتس‌اپ» پیام تازه را در گروه بفرستید. هر کس سهمی بردارد از «مانده» کم می‌شود و نفر بعدی فقط باقی‌مانده را می‌بیند. کپی و چسباندن لازم نیست؛ روی آیفون و اندروید، بدون حساب کاربری.</p>
  <div class="cost"><span style="font-size:22px" aria-hidden="true">🤝</span><div><b>همه‌ی هزینه‌ها بین همه تقسیم می‌شود.</b> هر کس قلمی را می‌خرد، رسید یا مبلغش را نگه دارد و بعد از سفر به «حسابداران اعظم»، سارا و فرشاد، اعلام کند؛ جمع کل بین همه تسهیم می‌شود. برداشتن یک قلم یعنی زحمت خریدن و آوردنش، نه پرداخت تنهایی هزینه‌اش.</div></div>
 
- <div class="step" id="step1"><h3><span class="num">۱</span>آخرین وضعیت گروه را بچسبانید</h3>
+ <div class="step" id="step1"><h3><span class="num">۱</span>آخرین وضعیت گروه</h3>
   <p class="meta" style="margin:.4em 0 0">در گروه خانوادگی، آخرین پیامی را که با «🍉 وضعیت سهم‌های یلدا» شروع می‌شود کامل کپی کنید و اینجا بچسبانید. اگر دو پیام وضعیت پشت سر هم آمده، هر دو را با هم بچسبانید. اگر اولین نفر هستید، این قدم را رد کنید.</p>
   <textarea class="in" id="paste" placeholder="پیام وضعیت را اینجا بچسبانید" aria-label="چسباندن پیام وضعیت"></textarea>
   <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><button class="b" type="button" id="pasteBtn" style="flex:1 1 12em">چسباندن از حافظه‌ی گوشی</button><button class="b pri" type="button" id="readBtn" style="flex:1 1 12em">خواندن وضعیت</button></div>
@@ -675,7 +675,7 @@ $('shareBtn').addEventListener('click',async e=>{const b=e.currentTarget;if(!rea
 /* ====== status ====== */
 function drawStatus(){
  const reg=registered();
- $('upd').textContent=S.seen?`بر اساس آخرین وضعیتی که روی این گوشی خوانده شده. ${fa(reg.length)} از ${fa(FAMS.length)} خانواده ثبت کرده‌اند.`:'هنوز وضعیت گروه روی این گوشی خوانده نشده؛ در بخش «سهم من» آخرین پیام وضعیت را بچسبانید.';
+ $('upd').textContent=S.seen?`بر اساس آخرین وضعیتی که روی این گوشی خوانده شده. ${fa(reg.length)} از ${fa(FAMS.length)} خانواده ثبت کرده‌اند.`:'هنوز وضعیت گروه روی این گوشی خوانده نشده؛ روی لینکِ آخرین پیام «وضعیت سهم‌ها» در گروه بزنید.';
  const open=ALL.filter(it=>!isDone(it)),done=ALL.length-open.length;
  $('sbar').style.width=(done/ALL.length*100).toFixed(0)+'%';
  $('sline').textContent=`${fa(done)} از ${fa(ALL.length)} قلم کامل برداشته شده است.`;
