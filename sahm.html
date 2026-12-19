@@ -493,7 +493,7 @@ const ITEMS=[
   ['j1','جوجه‌ی بی‌استخوان','۱۰ کیلو؛ اگر بال و کتف هم بگیریم ۱۱ کیلو (نفری ۳۰۰ تا ۳۵۰ گرم)',10,'کیلو',1],
   ['j2','ماست چکیده','',2,'کیلو',1],
   ['j3','روغن زرد','',1200,'گرم',200],
-  ['j4','برنج','',30,'پیمانه',5],
+  ['j4','برنج','',20,'پیمانه',5],
   ['j5','پودر زعفران','به قدر تزئین پلو',0,'',0],
   ['j6','سیخ','',30,'عدد',5],
   ['j7','آبکش بزرگ','',1,'عدد',1],
@@ -631,7 +631,7 @@ function summary(){
  let s=`🍉 وضعیت سهم‌های یلدای ۱۴۰۵\nآخرین ثبت: ${M.who||'—'} (${short(fam)})\n\n`;
  s+=`سهم ما برای شب یلدا: ${($('yin').value||'').trim()||'—'}\n`;
  s+='از خرید و لوازم برداشتیم:\n'+(picks.length?picks.map(it=>`• ${it[1]}${it[3]?': '+amt(e.c[it[0]],it):''}`).join('\n'):'—');
- if(M.note.trim())s+=`\nتوضیح: ${M.note.trim()}`;
+ if(e.n)s+=`\n📌 ${e.n}`;if(M.note.trim())s+=`\nتوضیح: ${M.note.trim()}`;
  s+=`\n\n📋 هنوز مانده (${fa(open.length)} قلم): ${open.join('، ')||'هیچ؛ همه‌چیز مسئول دارد'}`;
  s+=`\n\n✅ ثبت کرده‌اند (${fa(reg.length)} از ${fa(FAMS.length)}): ${reg.map(x=>short(FAMS[+x])).join('، ')||'—'}`;
  s+='\n\n🤝 همه‌ی هزینه‌ها بین همه تقسیم می‌شود.\n';
@@ -680,7 +680,7 @@ function drawStatus(){
  $('sbar').style.width=(done/ALL.length*100).toFixed(0)+'%';
  $('sline').textContent=`${fa(done)} از ${fa(ALL.length)} قلم کامل برداشته شده است.`;
  $('openList').innerHTML=open.map(it=>`<li>${it[1]}${it[3]?` (${amt(it[3]-takenCount(it),it)} از ${amt(it[3],it)} مانده)`:''}</li>`).join('');
- $('ylist').innerHTML=FAMS.filter(f=>f!=='عزیزجون').map(f=>{const e=S.f[FI(f)];return e&&e.by?`<div><b>${esc(short(f))}:</b> ${esc(e.y||'—')} <span class="meta">(ثبت: ${esc(e.by)})</span></div>`:`<div><b>${esc(short(f))}:</b> ${FAMLAST[f]||'—'} <span class="meta">(سهم پارسال؛ هنوز ثبت نکرده)</span></div>`}).join('');
+ $('ylist').innerHTML=FAMS.filter(f=>f!=='عزیزجون').map(f=>{const e=S.f[FI(f)];return e&&e.by?`<div><b>${esc(short(f))}:</b> ${esc(e.y||'—')}${e.n?` <i>· ${esc(e.n)}</i>`:''} <span class="meta">(ثبت: ${esc(e.by)})</span></div>`:`<div><b>${esc(short(f))}:</b> ${FAMLAST[f]||'—'} <span class="meta">(سهم پارسال؛ هنوز ثبت نکرده)</span></div>`}).join('');
 }
 drawAll();
 if(HOSTED&&!location.hash.startsWith('#s=')){const pm=document.querySelector('#step1 p.meta');if(pm)pm.innerHTML='ساده‌ترین راه: در گروه خانوادگی روی <b>لینک آخرین پیام «🍉 وضعیت سهم‌ها»</b> بزنید؛ صفحه وضعیت را خودش می‌خواند. اگر صفحه را مستقیم باز کرده‌اید، آن پیام را کپی کنید و اینجا بچسبانید. اولین نفر این قدم را رد کند.'}
@@ -882,4 +882,4 @@ fs.value=sv||famFromWho(M.who);drawCK();
 </script>
 </body>
 </html>
-<script>/*base*/if(!/[?&]b=/.test(location.search)){var h=location.hash.indexOf("#s=")===0?"%20"+location.hash.slice(3):"";location.replace(location.pathname+"?b=1#s=YL2%5BfVXNbtpAEH4Va06tZCHv%2BmdtPw41PXClalVFSEmFsQ9%2BgNwq9WJATZCBKMqbzNi3PEEfoZrdtcEJyoU141nm%2B775ZriB75BKF75CegOCP75BKlSiwkQkKvGF78IXDs8kpMKFaaDTp8KDNOBTmHACaeh5LkwjSAN%2ByEJIQxcWoc5fRDptZrJnvjkCG%2FTsKSD1%2BVT2e2JOye%2BXLvyEFPCIRwf3WHdVVzmU4wPlVOLeoXIymUzAhalOe58BSxfkJcHYi6UfeNISnMaQxh6XjQaQ0oV5BKn0BuiZ5ufCwlIQoTkTnTyzyI1WlvtUyDN%2BKmhNJR4c3GDDGJnMERsHd%2FhEeVdR7rR7bOgOd1Q4tMYT7qn49%2Fs%2Bf8cNa%2FMjVPA15udf8lNxFPkyED0%2FJuDpHsnhqe%2FWVNn%2BLYTB%2Bq7SA%2BW4B9uERyq5cLvtqtfbigpD5NRVHMVDVzGYcCR2JIPQC5UFo%2BUbyrzQiu%2F%2FoV%2FmhzZ4wKb9uBrleKIC96ZWNK4Ve57mZ4if6fqW7lya3prmcYsFR033MqFfZtJKkhkjZMpkZfHQ3MCFhTL%2Bjt9Y2dc1%2BSkwhrnuaj7tYAn%2F2mxYL8ZnB7XrrsIDi9FuHaxpjTU2WNkAK0klh421GgePVDj4jC%2BUc5Y2TI4bWrHgK9xgTSsqz%2BZqt7jDhvVttBtxpwvULLMaLQhfShWFYrwgZuEZsZmLkS7xFZJWcMtVL47eGgMKyvEFn6jkEbG%2B6CXQ%2FLT3HCodumNCzicmZiZk126ZgYN%2F2S24%2F8xMkpFhVCSDKAqGSTHw5mYfzQPT%2BL5TPSd%2FICqHWe%2FZ2wUgL13%2BTMXHji67qr2nguGxXheTnIhQKq8fHu3E0IXMAuPl6hvDss8H7QrKsbYlebTwyO20Kugqo32YJGEsVZL0KhgqP%2BzeM6T7tWeVUKNeM2jWQNi3veOvOXrOQXkB9g4bPOmdh49sX8rPyBsqWCZ%2BKHHn4GNXmY2x40vcZX1Td7vGw%2Btt1W5prRkOG%2FHN35jQ2i2Xy%2BV%2F%5D"+h)}</script>
+<script>/*base*/if(!/[?&]b=/.test(location.search)){var h=location.hash.indexOf("#s=")===0?"%20"+location.hash.slice(3):"";location.replace(location.pathname+"?b=1#s=YL2%5BjVbLjtpIFP2VUq06ktXyA2Pw5zAwCxazYTTRKEIKCD8WXs4iu0itSAaLwLghavUm33GvvZsvyCeMzq2y6U53o2xcdnGr6p5zz7nFB%2F2Xjn1H%2F67jD9rD408de9E4itxoMIyC0djRv2F65uvYc%2FRkIOETz9XxAKNnpsc6Dl3X0ZOhjgd4mYY6Dh29CCV%2BMZSwmYmeBWYY2EnXjp6OA4yR%2FR6b0Te%2Fv8fipaP%2F1rGmE50UHalsi7ZQnNBXTjino%2BL89vb2Vjt6ImEvI7Sj%2F9Cx5lVbcNocqeYVpmNFW86pbnaKSjrxilMqaa9u5Os7guWbv2PHd1QoztsC%2Bys6UMkpJ3rpaP8Kg5ORjkcucA17FnxHz4c69t2em6kQ6OiF5cgLzTiW4JmlxhTDkjvxzOcctXEtQ5xxyjndK9pSjZxB14lqRRV946QtOFEGPlWcKU7pTEfOfnz%2BlLxgj0qzCWdYBpzBNZwA4ooY%2FP6tk8UkskJZ2Gq%2BOOkrJ1IlAZGCWtUWnNOBMxIQJdVNioIouuMV1W3Ba7OcCtXseMN5kwJSQide0wPKnyuoYuno8EriQnmf0iNvkNCd2Rw03lPddJnRlkpe4ywqkdaJc84k2WbHKe3pKOnQHW3%2F%2BwjxbKmkCrvspS61DeA11ZwhBC85VciVTmYLJDx8knA4Go5cVwg1TF%2F4DSy%2Fc9%2BIyqgG2vIwa2Qz9eTHqW9rMDUKnEYmajrqVTVw9CIyzh39ZNJAzsTbwCj1Lb%2FOfNsyvOA111sTjC6mRlXpvtm1hbhQHFdTYSdQDrDNqdFyDZoyRQ%2F0yAmiRKEJbXmDqm2kQhvOL2pudlRRDV3UIn%2Bq5IASNEdPaR4Hvh8NQ%2B9565uFl4yNIZ%2FxMnoFpCXcYpWW2Omrz4ITeqRvnMOTVlwdBYLv3BZIOle8AiB1A2DGklWzAwJl5XZ8ByTjq9Y06c09U%2FGuRB2YoEfo992lg21bjv%2FUIw%2BcdX44iKhLpA41Z2Ia9MjmkwSh6dKec9qL3JudOGKr6AjBSxHVDXxrEMkE2mxbt%2F8q7Cq1XDoahL8JUKQcOno6MABx7wRG8cYo75%2B2Hc44obLrNWtp9UnP5ps3Rd9aeQXVKVROIDHazo%2FPX%2F6RPK%2FeBeHlSnP01NDftXxbk%2BiZ3AAb1bC9vjfda6aaY9J33R7nimo6S5%2FvL6se9E%2Fthw6gGharsAhCk5UiuJLuLdC3r9GTeDAX8YJeOktLe8T1I7wEv%2FAvw%2Bvqhya0tOqp6MAJZ7FqdkY18rijqi3ojNNycyPA1lvkhMuCU71cLv8H%5D"+h)}</script>
