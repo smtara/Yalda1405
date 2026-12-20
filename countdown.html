@@ -3,73 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>⏳ تا یلدای ۱۴۰۵ باباجان</title>
-<meta property="og:title" content="⏳ چقدر مانده تا یلدای ۱۴۰۵ باباجان؟">
-<meta property="og:description" content="چهارشنبه ۲ دی، ساعت ۱۵، آبسرد">
+<title>⏳ دورهمی یلدای ۱۴۰۵ خانواده‌ی بزرگ باباجان</title>
+<meta property="og:title" content="⏳ چقدر مانده تا دیدار سال؟ یلدای ۱۴۰۵ باباجان">
+<meta property="og:description" content="عید ولایت و دیدار سال · چهارشنبه ۲ دی، ساعت ۴:۴۴ بعدازظهر · آبسرد">
 <style>
 @font-face{font-family:Vz;src:url(Vazirmatn-Regular.woff2) format("woff2");font-weight:400}
 @font-face{font-family:Vz;src:url(Vazirmatn-Bold.woff2) format("woff2");font-weight:700}
 *{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{font-family:Vz,Tahoma,sans-serif;color:#fff;background:radial-gradient(120% 80% at 50% 0%,#6a1f4f 0%,#2a1438 55%,#140a1e 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px;overflow:hidden}
-.snow{position:fixed;inset:0;pointer-events:none}
-.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh)}}
-.pom{font-size:64px;line-height:1}
-h1{font-size:clamp(26px,6vw,44px);margin-top:10px;line-height:1.5}
-.sub{color:#ffc9d6;font-size:clamp(16px,3.6vw,22px);margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(64px,130px));gap:12px;margin:28px 0 18px;direction:rtl}
-.box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px 6px}
-.box b{display:block;font-size:clamp(34px,9vw,64px);line-height:1.2;font-variant-numeric:tabular-nums}
-.box span{font-size:clamp(13px,3vw,17px);color:#ffc9d6}
-.msg{font-size:clamp(17px,4vw,24px);line-height:1.8;max-width:560px}
-.links{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.links a{color:#fff;text-decoration:none;background:#e0284f;border-radius:999px;padding:10px 20px;font-size:16px}
+html,body{min-height:100%}
+body{font-family:Vz,Tahoma,sans-serif;color:#fff;text-align:center;overflow-x:hidden;
+background:radial-gradient(90% 55% at 50% 0%,#7a1f45 0%,#3a1238 45%,#170a1f 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px 12px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(20px,110vh,0)}}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.stars b{position:absolute;width:2px;height:2px;background:#ffe6a6;border-radius:50%;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.card{position:relative;z-index:1;width:min(640px,100%);padding:26px 16px 24px;border-radius:28px;
+background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));
+border:2px solid rgba(255,214,140,.35);box-shadow:0 20px 60px rgba(0,0,0,.45),inset 0 0 0 6px rgba(122,31,69,.35)}
+.border{position:absolute;left:12px;right:12px;height:14px;opacity:.55;
+background:repeating-linear-gradient(90deg,#ffd68c 0 6px,transparent 6px 12px,#e0284f 12px 18px,transparent 18px 24px)}
+.border.t{top:10px;border-radius:8px}.border.b{bottom:10px;border-radius:8px}
+.tag{display:inline-block;margin-top:10px;background:#0f6b4a;border:1px solid #7fd6b0;color:#eafff6;border-radius:999px;padding:6px 16px;font-size:clamp(14px,3.4vw,18px)}
+.tag i{font-style:normal;color:#ffd68c}
+h1{font-size:clamp(23px,5.8vw,38px);line-height:1.55;margin-top:12px}
+h1 span{display:block;color:#ffd68c;font-size:.8em}
+.when{color:#ffc9d6;font-size:clamp(15px,3.6vw,20px);margin-top:8px;line-height:1.8}
+.when b{color:#fff}
+.scene{margin:10px auto 0;width:min(420px,92%);height:auto;display:block}
+.flame{transform-origin:50% 100%;animation:fl 1.2s ease-in-out infinite alternate}
+.flame.f2{animation-duration:1.5s}.flame.f3{animation-duration:1.1s}
+@keyframes fl{0%{transform:scale(1,1) rotate(-3deg)}100%{transform:scale(.88,1.12) rotate(3deg)}}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px auto 12px;max-width:520px}
+.box{background:rgba(23,10,31,.55);border:1px solid rgba(255,214,140,.35);border-radius:18px;padding:12px 4px}
+.box b{display:block;font-size:clamp(32px,9vw,58px);line-height:1.15;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 0 18px rgba(224,40,79,.6)}
+.box span{font-size:clamp(12px,3vw,16px);color:#ffd68c}
+.done{grid-column:1/-1;padding:20px}
+.done b{font-size:clamp(28px,7.5vw,46px)}
+.verse{font-size:clamp(15px,3.6vw,19px);color:#f4e7ff;line-height:2;margin-top:6px}
+.verse small{display:block;color:#c9a9d9;font-size:.8em}
+.links{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.links a{color:#fff;text-decoration:none;background:#e0284f;border-radius:999px;padding:10px 20px;font-size:15px}
 .links a.alt{background:rgba(255,255,255,.14)}
-.done b{font-size:clamp(30px,8vw,52px)}
+@media (prefers-reduced-motion:reduce){.snow i,.stars b,.flame{animation:none}}
 </style>
 </head>
 <body>
+<div class="stars" id="stars"></div>
 <div class="snow" id="snow"></div>
-<div class="pom">🍉</div>
-<h1>تا شروع دورهمی یلدای باباجان</h1>
-<p class="sub">چهارشنبه ۲ دی ۱۴۰۵ · ساعت ۱۵ · آبسرد</p>
-<div class="grid" id="grid">
- <div class="box"><b id="d">–</b><span>روز</span></div>
- <div class="box"><b id="h">–</b><span>ساعت</span></div>
- <div class="box"><b id="m">–</b><span>دقیقه</span></div>
- <div class="box"><b id="s">–</b><span>ثانیه</span></div>
-</div>
-<p class="msg" id="msg">وسایل گرم، سهم شب یلدا و یک دنیا لبخند را فراموش نکنید.</p>
-<div class="links">
- <a href="./">برنامه و دعوت‌نامه</a>
- <a class="alt" href="sahm.html">سهم من</a>
-</div>
+<main class="card">
+ <div class="border t"></div><div class="border b"></div>
+ <div class="tag">🌿 عید ولایت <i>·</i> دیدار سال</div>
+ <h1>دورهمی یلدای ۱۴۰۵<span>خانواده‌ی بزرگ باباجان</span></h1>
+ <p class="when">چهارشنبه ۲ دی ۱۴۰۵ · ساعت <b>۴:۴۴</b> بعدازظهر<br>📍 محل قرار: <b>آبسرد</b></p>
+
+ <svg class="scene" viewBox="0 0 420 150" aria-hidden="true">
+  <defs>
+   <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd68c" stop-opacity=".55"/><stop offset="1" stop-color="#ffd68c" stop-opacity="0"/></radialGradient>
+   <linearGradient id="pm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e0284f"/><stop offset="1" stop-color="#8e0f2e"/></linearGradient>
+  </defs>
+  <!-- cloth -->
+  <path d="M10 128 Q210 112 410 128 L410 150 L10 150Z" fill="#6b1636"/>
+  <path d="M10 128 Q210 112 410 128" stroke="#ffd68c" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <!-- candles -->
+  <g><circle cx="58" cy="58" r="26" fill="url(#gl)"/><rect x="50" y="66" width="16" height="54" rx="3" fill="#f6eee2"/><path class="flame" d="M58 44 C50 56 52 64 58 66 C64 64 66 56 58 44Z" fill="#ffb347"/></g>
+  <g><circle cx="88" cy="74" r="20" fill="url(#gl)"/><rect x="82" y="80" width="12" height="40" rx="3" fill="#f6eee2"/><path class="flame f2" d="M88 63 C82 72 83 78 88 80 C93 78 94 72 88 63Z" fill="#ffc861"/></g>
+  <!-- watermelon slice -->
+  <g transform="translate(118 84)">
+   <path d="M0 36 A46 46 0 0 1 92 36Z" fill="#2f8a4a"/>
+   <path d="M5 36 A41 41 0 0 1 87 36Z" fill="#eaf6df"/>
+   <path d="M9 36 A37 37 0 0 1 83 36Z" fill="#e0284f"/>
+   <g fill="#2a1a12"><ellipse cx="30" cy="24" rx="2.4" ry="4"/><ellipse cx="46" cy="14" rx="2.4" ry="4"/><ellipse cx="62" cy="24" rx="2.4" ry="4"/><ellipse cx="46" cy="28" rx="2.4" ry="4"/></g>
+  </g>
+  <!-- hafez book -->
+  <g transform="translate(222 86)">
+   <path d="M0 6 Q24 -2 46 6 L46 40 Q24 32 0 40Z" fill="#2f5f86"/>
+   <path d="M46 6 Q68 -2 92 6 L92 40 Q68 32 46 40Z" fill="#244b6b"/>
+   <path d="M46 6 L46 40" stroke="#ffd68c" stroke-width="2"/>
+   <path d="M10 14 Q24 10 38 14 M10 22 Q24 18 38 22 M54 14 Q68 10 82 14 M54 22 Q68 18 82 22" stroke="#ffd68c" stroke-width="1.6" fill="none" opacity=".8"/>
+  </g>
+  <!-- pomegranates -->
+  <g transform="translate(330 70)">
+   <circle cx="22" cy="34" r="24" fill="url(#pm)"/>
+   <path d="M15 10 l3 -8 l4 6 l4 -6 l3 8Z" fill="#8e0f2e"/>
+   <ellipse cx="14" cy="26" rx="6" ry="9" fill="#fff" opacity=".18"/>
+  </g>
+  <g transform="translate(372 94)">
+   <circle cx="17" cy="17" r="17" fill="#f3d7c5"/><circle cx="17" cy="17" r="14" fill="#b3123a"/>
+   <g fill="#ff6b8a"><circle cx="11" cy="12" r="2.6"/><circle cx="18" cy="9" r="2.6"/><circle cx="24" cy="14" r="2.6"/><circle cx="13" cy="20" r="2.6"/><circle cx="20" cy="18" r="2.6"/><circle cx="17" cy="25" r="2.6"/><circle cx="24" cy="22" r="2.6"/></g>
+  </g>
+  <!-- third candle -->
+  <g><circle cx="312" cy="78" r="18" fill="url(#gl)"/><rect x="307" y="84" width="10" height="36" rx="3" fill="#f6eee2"/><path class="flame f3" d="M312 68 C307 76 308 82 312 84 C316 82 317 76 312 68Z" fill="#ffb347"/></g>
+ </svg>
+
+ <div class="grid" id="grid">
+  <div class="box"><b id="d">–</b><span>روز</span></div>
+  <div class="box"><b id="h">–</b><span>ساعت</span></div>
+  <div class="box"><b id="m">–</b><span>دقیقه</span></div>
+  <div class="box"><b id="s">–</b><span>ثانیه</span></div>
+ </div>
+ <p class="verse" id="verse">شب یلدا و دیدار عزیزان، چه خوش است<small>انار و هندوانه و فال حافظ، در انتظار شماست</small></p>
+ <div class="links">
+  <a href="./">برنامه و دعوت‌نامه</a>
+  <a class="alt" href="sahm.html">سهم من</a>
+ </div>
+</main>
 <script>
 (function(){
- var T=Date.UTC(2026,11,23,11,30,0); // 23 Dec 2026 15:00 Tehran (UTC+03:30)
- var E=Date.UTC(2026,11,25,8,30,0);  // 25 Dec 2026 12:00 Tehran
+ var T=Date.UTC(2026,11,23,13,14,0); // Wed 2 Dey 1405 = 23 Dec 2026, 16:44 Tehran (UTC+03:30)
+ var E=Date.UTC(2026,11,25,8,30,0);  // Fri 4 Dey, 12:00 Tehran
  var fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
  var pad=function(n){return n<10?'0'+n:''+n};
+ var $=function(id){return document.getElementById(id)};
  function tick(){
   var now=Date.now(),r=T-now;
   if(r<=0){
-   var g=document.getElementById('grid');
-   if(now<E){g.innerHTML='<div class="box done" style="grid-column:1/-1;padding:22px"><b>دورهمی شروع شد! 🎉</b><span>یلدا مبارک، خوش آمدید</span></div>';document.getElementById('msg').textContent='در آبسرد کنار هم هستیم؛ شب یلدا چهارشنبه شب.';}
-   else{g.innerHTML='<div class="box done" style="grid-column:1/-1;padding:22px"><b>یلدای ۱۴۰۵ تمام شد 💛</b><span>ممنون از همه برای این سه روز</span></div>';document.getElementById('msg').textContent='تا دورهمی بعدی!';}
+   if(now<E){$('grid').innerHTML='<div class="box done"><b>دیدار سال مبارک! 🎉</b><span>عید ولایت و یلدا مبارک؛ در آبسرد کنار هم هستیم</span></div>';}
+   else{$('grid').innerHTML='<div class="box done"><b>یلدای ۱۴۰۵ تمام شد 💛</b><span>ممنون از همه برای این دیدار</span></div>';$('verse').innerHTML='تا دیدار بعدی!';}
    return;
   }
   var s=Math.floor(r/1000),d=Math.floor(s/86400);s-=d*86400;var h=Math.floor(s/3600);s-=h*3600;var m=Math.floor(s/60);s-=m*60;
-  document.getElementById('d').textContent=fa(d);
-  document.getElementById('h').textContent=fa(pad(h));
-  document.getElementById('m').textContent=fa(pad(m));
-  document.getElementById('s').textContent=fa(pad(s));
+  $('d').textContent=fa(d);$('h').textContent=fa(pad(h));$('m').textContent=fa(pad(m));$('s').textContent=fa(pad(s));
   setTimeout(tick,1000-(Date.now()%1000));
  }
  tick();
- var sn=document.getElementById('snow'),html='';
- for(var i=0;i<40;i++){var x=(i*37)%100,dur=6+(i%7),del=-(i*0.9)%dur,sz=3+(i%4);html+='<i style="left:'+x+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+dur+'s;animation-delay:'+del+'s"></i>'}
- sn.innerHTML=html;
+ var html='';for(var i=0;i<42;i++){var x=(i*37)%100,dur=7+(i%7),del=-(i*1.1)%dur,sz=2+(i%4);html+='<i style="left:'+x+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+dur+'s;animation-delay:'+del+'s"></i>'}
+ $('snow').innerHTML=html;
+ var st='';for(var j=0;j<36;j++){st+='<b style="left:'+((j*53)%100)+'%;top:'+((j*29)%60)+'%;animation-delay:'+(j%5)*.6+'s"></b>'}
+ $('stars').innerHTML=st;
 })();
 </script>
 </body>
