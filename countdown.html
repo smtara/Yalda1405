@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>⏳ دورهمی یلدای ۱۴۰۵ خانواده‌ی بزرگ باباجان</title>
 <meta property="og:title" content="⏳ چقدر مانده تا دیدار سال؟ یلدای ۱۴۰۵ باباجان">
-<meta property="og:description" content="عید ولایت و دیدار سال · چهارشنبه ۲ دی، ساعت ۴:۴۴ بعدازظهر · آبسرد">
+<meta property="og:description" content="روز عید، روز مرد و دیدار سال · چهارشنبه ۲ دی، ساعت ۴:۴۴ بعدازظهر · آبسرد">
 <style>
 @font-face{font-family:Vz;src:url(Vazirmatn-Regular.woff2) format("woff2");font-weight:400}
 @font-face{font-family:Vz;src:url(Vazirmatn-Bold.woff2) format("woff2");font-weight:700}
@@ -27,6 +27,7 @@ background:repeating-linear-gradient(90deg,#ffd68c 0 6px,transparent 6px 12px,#e
 .border.t{top:10px;border-radius:8px}.border.b{bottom:10px;border-radius:8px}
 .tag{display:inline-block;margin-top:10px;background:#0f6b4a;border:1px solid #7fd6b0;color:#eafff6;border-radius:999px;padding:6px 16px;font-size:clamp(14px,3.4vw,18px)}
 .tag i{font-style:normal;color:#ffd68c}
+.wish{margin-top:10px;font-size:clamp(18px,4.6vw,26px);font-weight:700;color:#ffd68c;text-shadow:0 0 14px rgba(224,40,79,.55)}
 h1{font-size:clamp(23px,5.8vw,38px);line-height:1.55;margin-top:12px}
 h1 span{display:block;color:#ffd68c;font-size:.8em}
 .when{color:#ffc9d6;font-size:clamp(15px,3.6vw,20px);margin-top:8px;line-height:1.8}
@@ -54,7 +55,8 @@ h1 span{display:block;color:#ffd68c;font-size:.8em}
 <div class="snow" id="snow"></div>
 <main class="card">
  <div class="border t"></div><div class="border b"></div>
- <div class="tag">🌿 عید ولایت <i>·</i> دیدار سال</div>
+ <div class="tag">🌿 روز عید <i>·</i> روز مرد <i>·</i> دیدار سال</div>
+ <p class="wish">🕯️ یلدای همه مبارک 🕯️</p>
  <h1>دورهمی یلدای ۱۴۰۵<span>خانواده‌ی بزرگ باباجان</span></h1>
  <p class="when">چهارشنبه ۲ دی ۱۴۰۵ · ساعت <b>۴:۴۴</b> بعدازظهر<br>📍 محل قرار: <b>آبسرد</b></p>
 
@@ -69,12 +71,15 @@ h1 span{display:block;color:#ffd68c;font-size:.8em}
   <!-- candles -->
   <g><circle cx="58" cy="58" r="26" fill="url(#gl)"/><rect x="50" y="66" width="16" height="54" rx="3" fill="#f6eee2"/><path class="flame" d="M58 44 C50 56 52 64 58 66 C64 64 66 56 58 44Z" fill="#ffb347"/></g>
   <g><circle cx="88" cy="74" r="20" fill="url(#gl)"/><rect x="82" y="80" width="12" height="40" rx="3" fill="#f6eee2"/><path class="flame f2" d="M88 63 C82 72 83 78 88 80 C93 78 94 72 88 63Z" fill="#ffc861"/></g>
-  <!-- watermelon slice -->
-  <g transform="translate(118 84)">
-   <path d="M0 36 A46 46 0 0 1 92 36Z" fill="#2f8a4a"/>
-   <path d="M5 36 A41 41 0 0 1 87 36Z" fill="#eaf6df"/>
-   <path d="M9 36 A37 37 0 0 1 83 36Z" fill="#e0284f"/>
-   <g fill="#2a1a12"><ellipse cx="30" cy="24" rx="2.4" ry="4"/><ellipse cx="46" cy="14" rx="2.4" ry="4"/><ellipse cx="62" cy="24" rx="2.4" ry="4"/><ellipse cx="46" cy="28" rx="2.4" ry="4"/></g>
+  <!-- labu (cooked beets) bowl -->
+  <g transform="translate(118 78)">
+   <ellipse cx="46" cy="22" rx="40" ry="12" fill="#5a0f3a"/>
+   <circle cx="28" cy="18" r="13" fill="#8a1450"/><circle cx="50" cy="14" r="14" fill="#9c1a5c"/><circle cx="68" cy="20" r="12" fill="#7a0f45"/>
+   <path d="M50 0 q4 -8 10 -10 M50 0 q-4 -7 -10 -8" stroke="#3f8f4a" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <circle cx="46" cy="10" r="4" fill="#fff" opacity=".18"/>
+   <path d="M2 24 Q46 70 90 24Z" fill="#f6eee2"/>
+   <path d="M2 24 Q46 70 90 24" stroke="#2f5f86" stroke-width="3" fill="none"/>
+   <path d="M14 34 Q46 54 78 34" stroke="#2f5f86" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
   </g>
   <!-- hafez book -->
   <g transform="translate(222 86)">
@@ -103,7 +108,7 @@ h1 span{display:block;color:#ffd68c;font-size:.8em}
   <div class="box"><b id="m">–</b><span>دقیقه</span></div>
   <div class="box"><b id="s">–</b><span>ثانیه</span></div>
  </div>
- <p class="verse" id="verse">شب یلدا و دیدار عزیزان، چه خوش است<small>انار و هندوانه و فال حافظ، در انتظار شماست</small></p>
+ <p class="verse" id="verse">شب یلدا و دیدار عزیزان، چه خوش است<small>انار و لبو و فال حافظ، در انتظار شماست</small></p>
  <div class="links">
   <a href="./">برنامه و دعوت‌نامه</a>
   <a class="alt" href="sahm.html">سهم من</a>
@@ -119,7 +124,7 @@ h1 span{display:block;color:#ffd68c;font-size:.8em}
  function tick(){
   var now=Date.now(),r=T-now;
   if(r<=0){
-   if(now<E){$('grid').innerHTML='<div class="box done"><b>دیدار سال مبارک! 🎉</b><span>عید ولایت و یلدا مبارک؛ در آبسرد کنار هم هستیم</span></div>';}
+   if(now<E){$('grid').innerHTML='<div class="box done"><b>دیدار سال مبارک! 🎉</b><span>عید و یلدا مبارک؛ در آبسرد کنار هم هستیم</span></div>';}
    else{$('grid').innerHTML='<div class="box done"><b>یلدای ۱۴۰۵ تمام شد 💛</b><span>ممنون از همه برای این دیدار</span></div>';$('verse').innerHTML='تا دیدار بعدی!';}
    return;
   }
