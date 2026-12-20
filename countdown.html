@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>⏳ تا یلدای ۱۴۰۵ باباجان</title>
+<meta property="og:title" content="⏳ چقدر مانده تا یلدای ۱۴۰۵ باباجان؟">
+<meta property="og:description" content="چهارشنبه ۲ دی، ساعت ۱۵، آبسرد">
+<style>
+@font-face{font-family:Vz;src:url(Vazirmatn-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Vz;src:url(Vazirmatn-Bold.woff2) format("woff2");font-weight:700}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:Vz,Tahoma,sans-serif;color:#fff;background:radial-gradient(120% 80% at 50% 0%,#6a1f4f 0%,#2a1438 55%,#140a1e 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px;overflow:hidden}
+.snow{position:fixed;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+.pom{font-size:64px;line-height:1}
+h1{font-size:clamp(26px,6vw,44px);margin-top:10px;line-height:1.5}
+.sub{color:#ffc9d6;font-size:clamp(16px,3.6vw,22px);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(64px,130px));gap:12px;margin:28px 0 18px;direction:rtl}
+.box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px 6px}
+.box b{display:block;font-size:clamp(34px,9vw,64px);line-height:1.2;font-variant-numeric:tabular-nums}
+.box span{font-size:clamp(13px,3vw,17px);color:#ffc9d6}
+.msg{font-size:clamp(17px,4vw,24px);line-height:1.8;max-width:560px}
+.links{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.links a{color:#fff;text-decoration:none;background:#e0284f;border-radius:999px;padding:10px 20px;font-size:16px}
+.links a.alt{background:rgba(255,255,255,.14)}
+.done b{font-size:clamp(30px,8vw,52px)}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<div class="pom">🍉</div>
+<h1>تا شروع دورهمی یلدای باباجان</h1>
+<p class="sub">چهارشنبه ۲ دی ۱۴۰۵ · ساعت ۱۵ · آبسرد</p>
+<div class="grid" id="grid">
+ <div class="box"><b id="d">–</b><span>روز</span></div>
+ <div class="box"><b id="h">–</b><span>ساعت</span></div>
+ <div class="box"><b id="m">–</b><span>دقیقه</span></div>
+ <div class="box"><b id="s">–</b><span>ثانیه</span></div>
+</div>
+<p class="msg" id="msg">وسایل گرم، سهم شب یلدا و یک دنیا لبخند را فراموش نکنید.</p>
+<div class="links">
+ <a href="./">برنامه و دعوت‌نامه</a>
+ <a class="alt" href="sahm.html">سهم من</a>
+</div>
+<script>
+(function(){
+ var T=Date.UTC(2026,11,23,11,30,0); // 23 Dec 2026 15:00 Tehran (UTC+03:30)
+ var E=Date.UTC(2026,11,25,8,30,0);  // 25 Dec 2026 12:00 Tehran
+ var fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+ var pad=function(n){return n<10?'0'+n:''+n};
+ function tick(){
+  var now=Date.now(),r=T-now;
+  if(r<=0){
+   var g=document.getElementById('grid');
+   if(now<E){g.innerHTML='<div class="box done" style="grid-column:1/-1;padding:22px"><b>دورهمی شروع شد! 🎉</b><span>یلدا مبارک، خوش آمدید</span></div>';document.getElementById('msg').textContent='در آبسرد کنار هم هستیم؛ شب یلدا چهارشنبه شب.';}
+   else{g.innerHTML='<div class="box done" style="grid-column:1/-1;padding:22px"><b>یلدای ۱۴۰۵ تمام شد 💛</b><span>ممنون از همه برای این سه روز</span></div>';document.getElementById('msg').textContent='تا دورهمی بعدی!';}
+   return;
+  }
+  var s=Math.floor(r/1000),d=Math.floor(s/86400);s-=d*86400;var h=Math.floor(s/3600);s-=h*3600;var m=Math.floor(s/60);s-=m*60;
+  document.getElementById('d').textContent=fa(d);
+  document.getElementById('h').textContent=fa(pad(h));
+  document.getElementById('m').textContent=fa(pad(m));
+  document.getElementById('s').textContent=fa(pad(s));
+  setTimeout(tick,1000-(Date.now()%1000));
+ }
+ tick();
+ var sn=document.getElementById('snow'),html='';
+ for(var i=0;i<40;i++){var x=(i*37)%100,dur=6+(i%7),del=-(i*0.9)%dur,sz=3+(i%4);html+='<i style="left:'+x+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+dur+'s;animation-delay:'+del+'s"></i>'}
+ sn.innerHTML=html;
+})();
+</script>
+</body>
+</html>
