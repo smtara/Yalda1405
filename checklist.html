@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>✅ چک‌لیست سفر یلدای ۱۴۰۵ · آبسرد</title>
+<meta property="og:title" content="✅ چک‌لیست سفر یلدای ۱۴۰۵ خانواده‌ی باباجان">
+<meta property="og:description" content="نام خانواده‌تان را بزنید و وسایل را تیک بزنید">
+<style>
+@font-face{font-family:Vz;src:url(Vazirmatn-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Vz;src:url(Vazirmatn-Bold.woff2) format("woff2");font-weight:700}
+*{box-sizing:border-box;margin:0}
+body{font-family:Vz,Tahoma,sans-serif;background:#f7f2ee;color:#2a1a2e;line-height:1.8;padding:0 0 40px}
+header{background:linear-gradient(180deg,#5a1a44,#2a1438);color:#fff;padding:22px 16px 18px;text-align:center}
+header h1{font-size:24px;line-height:1.5}
+header p{color:#ffd68c;font-size:15px}
+.wrap{max-width:640px;margin:0 auto;padding:0 12px}
+.wx{background:#eaf3fb;border:1px solid #c8dced;border-radius:14px;padding:10px 14px;margin:14px 0;font-size:14.5px;color:#1e3f5c}
+label.sel{display:block;font-weight:700;margin:14px 0 6px}
+select{width:100%;font:inherit;font-size:17px;padding:10px 12px;border-radius:12px;border:2px solid #b3123a;background:#fff;color:#2a1a2e}
+.prog{margin:12px 0 4px;font-size:14px;color:#6b5a70;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.bar{height:8px;background:#e9dde6;border-radius:9px;overflow:hidden;margin-bottom:6px}.bar i{display:block;height:100%;width:0;background:#0f8a5a;transition:width .2s}
+.sec{background:#fff;border-radius:16px;padding:12px 14px;margin-top:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.sec h2{font-size:17px;color:#8e0f2e;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.sec h2 small{font-size:13px;color:#6b5a70;font-weight:400}
+.it{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid #f1e8ee;cursor:pointer}
+.it:first-of-type{border-top:0}
+.it input{width:22px;height:22px;margin-top:3px;accent-color:#0f8a5a;flex:0 0 auto}
+.it span{font-size:15.5px}
+.it.done span{color:#9a8aa0;text-decoration:line-through}
+.note{font-size:14px;color:#5a4a60;background:#fff6e3;border-radius:10px;padding:6px 10px;margin-top:6px}
+.empty{font-size:14.5px;color:#7a6880;padding:4px 0}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:center}
+.btns a,.btns button{font:inherit;font-size:14px;border:0;border-radius:999px;padding:8px 16px;background:#2a1438;color:#fff;text-decoration:none;cursor:pointer}
+.btns .light{background:#e9dde6;color:#2a1438}
+.hint{text-align:center;color:#7a6880;font-size:13px;margin-top:12px}
+@media print{header{background:none;color:#000}.btns,.prog,.bar,label.sel,select{display:none}.sec{box-shadow:none;border:1px solid #ddd}}
+</style>
+</head>
+<body>
+<header>
+ <h1>✅ چک‌لیست سفر یلدای ۱۴۰۵</h1>
+ <p>خانواده‌ی بزرگ باباجان · آبسرد · چهارشنبه ۲ تا جمعه ۴ دی</p>
+</header>
+<div class="wrap">
+ <div class="wx">🌤️ هوای آبسرد در روزهای سفر صاف و بی‌بارش پیش‌بینی شده است: روزها حدود ۳ درجه‌ی سانتی‌گراد و شب‌ها تا ۷ درجه‌ی سانتی‌گراد زیر صفر. بیشتر وقت‌مان داخل ویلای گرم است؛ برای داخل لباس سبک و راحت، و برای بیرون یک کاپشن گرم کافی است.</div>
+ <label class="sel" for="fam">خانواده‌ی شما:</label>
+ <select id="fam"><option value="">نام خانواده را انتخاب کنید…</option></select>
+ <div id="out"></div>
+ <p class="hint" id="asof">سهم‌ها طبق آخرین وضعیت ثبت‌شده تا سه‌شنبه ۱ دی است. اگر چیزی جا افتاده، در «سهم من» اصلاح کنید.</p>
+ <div class="btns">
+  <a href="sahm.html">سهم من</a>
+  <a class="light" href="./">برنامه</a>
+  <a class="light" href="countdown.html">⏳ شمارش معکوس</a>
+ </div>
+</div>
+<script>
+(function(){
+var D=[{"f": "عزیزجون", "m": ["عزیزجون"], "i": [], "y": "یک دنیا صفا و گرما", "n": ""}, {"f": "دایی محمود و ویدا خانم", "m": ["دایی محمود", "ویدا خانم", "هلیا"], "i": ["خامه: ۲ بسته", "مربا: ۱ مدل", "عسل: ۴۰۰ گرم", "روغن برای نیمرو: ۵۰۰ گرم", "سیب‌زمینی دایی محمودی برای گریل: ۴ کیلو", "سس سیب‌زمینی", "فینگرفود خانگی: ۱ سهم (۳۰ واحد فینگرفود)", "سس‌ها: ۵ نوع", "ذغال خوب (+ رفیق بد): ۲ بسته", "پفک: ۱ نوع", "اسفند", "رختخواب اضافه (تشک، پتو، بالش): ۲ دست", "فلاسک: ۱ عدد", "ظروف سفری", "چاقوی بزرگ: ۱ عدد", "ماهیتابه‌ی بزرگ: ۳ عدد", "دستمال کاغذی", "کیسه فریزر", "کیسه زباله"], "y": "سس دایی محمود و....", "n": "فینگرفود: بورک اسفناج (اسپیناج پای)، ویدا خانم"}, {"f": "دایی ابراهیم و فاطمه خانم", "m": ["دایی ابراهیم", "فاطمه خانم", "مهشید"], "i": ["تخم‌مرغ: ۸۰ عدد", "مواد فرنی", "فینگرفود خانگی: ۱ سهم (۳۰ واحد فینگرفود)", "برنج: ۲۰ پیمانه", "سیخ: ۲۰ عدد", "نان ساندویچی کوچک: ۴۰ عدد", "آبنبات بجنوردی", "ذغال خوب (+ رفیق بد): ۲ بسته", "اسفند", "رختخواب اضافه (تشک، پتو، بالش): ۱ دست", "فلاسک: ۲ عدد", "تخته: ۱ عدد", "سینی کوچک: ۲ عدد", "سفره‌ی پارچه‌ای یلدا: ۱ عدد", "شمع وارمر"], "y": "لوازم کاچی مخصوص", "n": "فینگرفود: مهشید (سهم آخر)"}, {"f": "دایی احمد و بهاره خانم", "m": ["دایی احمد", "بهاره خانم", "یونا"], "i": ["پنیر لیقوان: ۱٬۰۰۰ گرم", "عسل: ۴۰۰ گرم", "مغز گردو: ۵۰۰ گرم", "دمنوش"], "y": "نان یوخه، دارچین آفریقایی، کلوچه مسقطی، نان قاق و ...", "n": ""}, {"f": "علیرضا تارا", "m": ["علیرضا تارا"], "i": [], "y": "", "n": ""}, {"f": "علی آقای بزرگ و دکتر فاطمه", "m": ["علی آقای بزرگ", "دکتر فاطمه"], "i": ["آبنبات بجنوردی"], "y": "باقلوا، سوهان کنجدی، آب‌نبات بجنوردی، قره‌قروت و سنجد", "n": ""}, {"f": "علی آقا اتابکی و دکتر مریم تارا", "m": ["علی آقا اتابکی", "دکتر مریم تارا", "محمدامین", "نهال"], "i": ["پنیر لاکتیکی یا خامه‌ای: ۱٬۰۰۰ گرم", "کره: ۴۰۰ گرم", "مواد پنکیک", "ماست چکیده: ۲ کیلو", "پودر زعفران", "سیخ: ۱۰ عدد", "آبکش بزرگ: ۱ عدد", "سوسیس: ۲ کیلو", "خیارشور: ۵۰۰ گرم", "گوجه: ۲ کیلو", "نوشابه و دلستر: ۱۰ لیتر", "ماست: ۱ سطل", "ذغال خوب (+ رفیق بد): ۴ بسته", "تخمه: ۲ نوع", "نمک (غیر از خودتون): ۱ بسته", "فلاسک: ۱ عدد", "ظروف سفری", "لیوان شیشه‌ای", "سینی بزرگ: ۱ عدد", "چاقوی بزرگ: ۱ عدد", "لیوان کاغذی: ۱۰۰ عدد", "سفره‌ی یکبار مصرف: ۴۰ متر", "دستمال کاغذی", "کیسه فریزر", "کیسه زباله", "بخاری کوچک پارس خزر: ۱ عدد"], "y": "چیزکیک انار،کیک لیوانی در سه طعم،کرامبل آلبالو", "n": ""}, {"f": "مریم معصومی و اسماعیل", "m": ["مریم معصومی", "اسماعیل"], "i": ["سوسیس: ۲ کیلو", "رختخواب اضافه (تشک، پتو، بالش): ۱ دست", "فلاسک: ۱ عدد", "ظروف سفری", "لیوان شیشه‌ای", "تخته: ۱ عدد", "سینی بزرگ: ۱ عدد", "سینی کوچک: ۱ عدد", "چاقوی بزرگ: ۱ عدد", "قابلمه‌ی بزرگ برای ۳۰ نفر: ۱ عدد", "گل شاخه‌ای"], "y": "کیک سه شیر و فال (با ابتکار جدید)", "n": "همچنین می‌آوریم: موسیر، ۳ گلدان، جای شمع، دیوان حافظ شیرازی"}, {"f": "سارا و فرشاد", "m": ["سارا", "فرشاد"], "i": ["نان سنگک یا بربری: ۱۰ عدد", "فینگرفود خانگی: ۱ سهم (۳۰ واحد فینگرفود)", "بلال: ۳۰ عدد", "رختخواب اضافه (تشک، پتو، بالش): ۲ دست", "کتری بزرگ: ۱ عدد"], "y": "خوراکی خفن", "n": ""}, {"f": "هدی و طه", "m": ["هدی", "طه"], "i": ["مواد پنکیک", "جوجه‌ی بی‌استخوان: ۱۰ کیلو", "قند و نبات", "ذغال خوب (+ رفیق بد): ۲ بسته", "رختخواب اضافه (تشک، پتو، بالش): ۱ دست", "فلاسک: ۱ عدد", "یخدان: ۱ عدد", "سینی بزرگ: ۲ عدد", "سینی کوچک: ۱ عدد", "بخاری کوچک پارس خزر: ۱ عدد"], "y": "خوراکی‌های ویژه", "n": "جوجه‌کباب (از دو تا چهار طعم)، ۱۰ کیلو"}, {"f": "هما و دانیال", "m": ["هما", "دانیال"], "i": ["فینگرفود خانگی: ۱ سهم (۳۰ واحد فینگرفود)", "خیارشور: ۱٬۰۰۰ گرم", "چیپس: ۱۰ بسته", "نوشابه و دلستر: ۱۵ لیتر", "پفک: ۳ نوع"], "y": "قاسم جدید", "n": "فینگرفود: هنوز فکر می‌کنه 🤔"}, {"f": "نرگس خانم و رهام", "m": ["نرگس خانم", "رهام"], "i": [], "y": "اناردون، کدو حلوایی و لبو پخته", "n": ""}, {"f": "هادی آقا و فرشته خانم", "m": ["هادی آقا", "فرشته خانم"], "i": ["مربا: ۱ مدل", "فینگرفود خانگی: ۱ سهم (۳۰ واحد فینگرفود)", "روغن زرد: ۱٬۲۰۰ گرم", "ترشی یا شور: ۱ کیلو", "آبنبات بجنوردی", "رختخواب اضافه (تشک، پتو، بالش): ۱ دست", "فلاسک: ۱ عدد", "ظروف سفری", "لیوان شیشه‌ای", "تخته: ۱ عدد", "سینی بزرگ: ۱ عدد", "چاقوی بزرگ: ۲ عدد", "قابلمه‌ی بزرگ برای ۳۰ نفر: ۱ عدد", "دستمال کاغذی"], "y": "قره‌قروت خیلی ترش اشتهاباز‌کن", "n": "فینگرفود: سمبوسه ماش و عدس"}, {"f": "امیرعلی", "m": ["امیرعلی"], "i": ["نان سنگک یا بربری: ۱۰ عدد", "تخمه: ۲ نوع", "رختخواب اضافه (تشک، پتو، بالش): ۱ دست"], "y": "", "n": "تخمه: کدو دو آتیشه و آفتابگردان"}, {"f": "گلبهار خانم", "m": ["گلبهار خانم"], "i": [], "y": "انار", "n": ""}];
+var fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var PERSON=['گوشی، شارژر و کابل (و ساعت و شارژرش)','داروهای همیشگی و نسخه، عینک','کارت ملی و کارت بانکی','لباس راحتی برای داخل ویلا و لباس خواب','لباس زیر و جوراب برای ۳ روز','دمپایی برای داخل ویلا','کفش و کاپشن برای رفت‌وآمد','وسایل یک وعده حمام: حوله، شامپو و صابون، مسواک و خمیردندان، شانه'];
+var SNOW=['کلاه و شال‌گردن','دستکش (ترجیحاً ضدآب)','یک جفت جوراب گرم اضافه'];
+var DISH=['بشقاب','پیش‌دستی یا کاسه','قاشق و چنگال','استکان چای','لیوان'];
+var KIDS={'یونا':'لباس اضافه، پوشک و دستمال مرطوب، وسایل خواب','محمدامین':'لباس اضافه و یک سرگرمی کوچک','نهال':'لباس اضافه و یک سرگرمی کوچک'};
+var sel=document.getElementById('fam'),out=document.getElementById('out');
+D.forEach(function(f,i){var o=document.createElement('option');o.value=i;o.textContent=f.f;sel.appendChild(o)});
+var KEY='yalda1405-checklist-v1',st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function sec(title,sub,items,fk,sk){
+ var h='<div class="sec"><h2>'+title+(sub?'<small>'+sub+'</small>':'')+'</h2>';
+ items.forEach(function(t,j){var id=fk+'|'+sk+'|'+j,ck=st[id];h+='<label class="it'+(ck?' done':'')+'"><input type="checkbox" data-id="'+esc(id)+'"'+(ck?' checked':'')+'><span>'+esc(t)+'</span></label>'});
+ return h+'</div>';
+}
+function render(){
+ var i=sel.value;if(i===''){out.innerHTML='';return}
+ var f=D[i],n=f.m.length,per=n>1?'برای هر کدام از '+fa(n)+' نفر':'';
+ var h='<div class="prog"><span id="cnt"></span><span>'+esc(f.m.join('، '))+'</span></div><div class="bar"><i id="bar"></i></div>';
+ h+=sec('🎒 وسایل شخصی',per,PERSON,f.f,'p');
+ h+=sec('❄️ برف‌بازی پنجشنبه',per,SNOW,f.f,'s');
+ h+=sec('🍽️ وسایل غذاخوری شخصی',per,DISH,f.f,'d');
+ var fam=['یک زیرانداز (اگر دارید)'];
+ f.m.forEach(function(m){if(KIDS[m])fam.push('برای '+m+': '+KIDS[m])});
+ h+=sec('🧺 برای خانواده','',fam,f.f,'f');
+ if(f.i.length)h+=sec('🛒 سهم شما از فهرست خرید و لوازم','',f.i,f.f,'i');
+ else h+='<div class="sec"><h2>🛒 سهم شما از فهرست خرید و لوازم</h2><p class="empty">چیزی از فهرست خرید به اسم شما ثبت نشده است.</p></div>';
+ var y=f.y?['سهم شب یلدا: '+f.y]:[];
+ h+=y.length?sec('🌙 سهم شب یلدا','',y,f.f,'y'):'<div class="sec"><h2>🌙 سهم شب یلدا</h2><p class="empty">هنوز ثبت نشده است.</p></div>';
+ if(f.n)h=h.replace(/(🌙 سهم شب یلدا<\/h2>[\s\S]*?)<\/div>$/,'$1<p class="note">📌 '+esc(f.n)+'</p></div>');
+ out.innerHTML=h;count();
+}
+function count(){var a=out.querySelectorAll('input[type=checkbox]'),c=0;a.forEach(function(x){if(x.checked)c++});
+ var t=document.getElementById('cnt');if(t)t.textContent=fa(c)+' از '+fa(a.length)+' مورد آماده است';var b=document.getElementById('bar');if(b)b.style.width=(a.length?c*100/a.length:0)+'%'}
+out.addEventListener('change',function(e){var x=e.target;if(!x.dataset||!x.dataset.id)return;if(x.checked)st[x.dataset.id]=1;else delete st[x.dataset.id];save();x.parentNode.classList.toggle('done',x.checked);count()});
+sel.addEventListener('change',function(){try{localStorage.setItem(KEY+'-fam',sel.value)}catch(e){}render()});
+var q=new URLSearchParams(location.search).get('f'),pre=null;
+if(q!==null){D.forEach(function(f,i){if(f.f===q)pre=i})}
+if(pre===null){try{var v=localStorage.getItem(KEY+'-fam');if(v!==null&&D[v])pre=v}catch(e){}}
+if(pre!==null){sel.value=pre;render()}
+})();
+</script>
+</body>
+</html>
