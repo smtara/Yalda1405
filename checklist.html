@@ -30,6 +30,13 @@ select{width:100%;font:inherit;font-size:17px;padding:10px 12px;border-radius:12
 .it.done span{color:#9a8aa0;text-decoration:line-through}
 .note{font-size:14px;color:#5a4a60;background:#fff6e3;border-radius:10px;padding:6px 10px;margin-top:6px}
 .q{display:inline-block;direction:ltr;unicode-bidi:isolate;background:#0f8a5a;color:#fff;border-radius:999px;padding:0 8px;font-size:12.5px;font-weight:700;margin-right:4px;vertical-align:1px}
+.loc{background:#fff;border-radius:16px;padding:12px 14px;margin-top:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.loc h2{font-size:17px;color:#8e0f2e}
+.loc h3{font-size:15.5px;margin-top:10px}
+.loc p{font-size:14.5px;color:#4a3a50}
+.loc .lk{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.loc .lk a{font-size:14px;border-radius:999px;padding:6px 14px;text-decoration:none;background:#0f8a5a;color:#fff}
+.loc .lk a.g{background:#1a5fb4}
 .empty{font-size:14.5px;color:#7a6880;padding:4px 0}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:center}
 .btns a,.btns button{font:inherit;font-size:14px;border:0;border-radius:999px;padding:8px 16px;background:#2a1438;color:#fff;text-decoration:none;cursor:pointer}
@@ -48,6 +55,14 @@ select{width:100%;font:inherit;font-size:17px;padding:10px 12px;border-radius:12
  <label class="sel" for="fam">خانواده‌ی شما:</label>
  <select id="fam"><option value="">نام خانواده را انتخاب کنید…</option></select>
  <div id="out"></div>
+ <div class="loc">
+  <h2>📍 قرار و مسیر</h2>
+  <h3>حرکت دسته‌جمعی: چهارشنبه ۲ دی، ساعت ۱۳:۴۵</h3>
+  <p>محل قرار در تهران؛ هر کس توانست خودش را به قرار برساند.</p>
+  <div class="lk"><a href="https://neshan.org/maps/@35.723568,51.595846,17.0z,0.0p" target="_blank" rel="noopener">محل قرار در نشان</a><a class="g" href="https://maps.app.goo.gl/V6Nw9yYqzW47wX1c6" target="_blank" rel="noopener">محل قرار در گوگل‌مپ</a></div>
+  <h3>ویلا: آبسرد، دماوند</h3>
+  <div class="lk"><a href="https://neshan.org/maps/@35.628813,52.166188,17.0z,0.0p" target="_blank" rel="noopener">ویلا در نشان</a><a class="g" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.628813,52.166188" target="_blank" rel="noopener">ویلا در گوگل‌مپ</a></div>
+ </div>
  <p class="hint" id="asof">سهم‌ها طبق آخرین وضعیت ثبت‌شده تا سه‌شنبه ۱ دی است. اگر چیزی جا افتاده، در «سهم من» اصلاح کنید.</p>
  <div class="btns">
   <a href="sahm.html">سهم من</a>
